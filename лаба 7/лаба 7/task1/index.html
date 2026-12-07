@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Студент">
+
+  <meta name="description" content="Зелёный дневник — блог о уходе за комнатными растениями: полив, пересадка и подборки растений для начинающих цветоводов.">
+  <meta name="keywords" content="уход за комнатными растениями, блог о растениях, комнатные растения для начинающих, полив суккулентов, пересадка монстеры">
+
+  <title>Зелёный дневник — блог о комнатных растениях</title>
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h1 class="visually-hidden">Зелёный дневник — блог о комнатных растениях</h1>
+
+
+  <header class="header" id="home">
+    <div class="container header-inner">
+      <a href="#home" class="logo">🌿 Зелёный дневник</a>
+
+      <nav id="menu" class="menu">
+        <ul>
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#articles">Статьи</a></li>
+          <li><a href="#about">О блоге</a></li>
+          <li><a href="#subscribe">Контакты</a></li>
+        </ul>
+      </nav>
+
+
+      <div class="burger">
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="container content-wrap" id="articles">
+
+
+    <section class="posts-list">
+      <article class="post-card">
+        <img src="images/monstera.jpg" alt="Монстера" class="post-image">
+        <div class="post-content">
+          <h3 class="post-title">Монстера: уход и пересадка</h3>
+          <p>Рассказываем, как часто поливать монстеру, какой грунт выбрать и когда делать пересадку, чтобы растение чувствовало себя как в тропическом лесу.</p>
+          <a href="#" class="more-link">Подробнее →</a>
+        </div>
+      </article>
+
+      <article class="post-card">
+        <img src="images/succulent.jpg" alt="Суккулент алоэ" class="post-image">
+        <div class="post-content">
+          <h3 class="post-title">Как правильно поливать суккуленты</h3>
+          <p>Суккуленты не любят лишнюю влагу. Разбираемся, как определить, что растению действительно нужна вода, и чем опасен перелив.</p>
+          <a href="#" class="more-link">Подробнее →</a>
+        </div>
+      </article>
+
+      <article class="post-card">
+        <img src="images/pothos.jpg" alt="Потос — растение для новичков" class="post-image">
+        <div class="post-content">
+          <h3 class="post-title">Топ-5 растений для новичков</h3>
+          <p>Собрали пятёрку неприхотливых растений, которые простят новичку пару ошибок и всё равно будут радовать зелёной листвой.</p>
+          <a href="#" class="more-link">Подробнее →</a>
+        </div>
+      </article>
+    </section>
+
+
+    <aside class="sidebar">
+      <div class="widget widget-recent">
+        <h3 class="widget-title">Последние записи</h3>
+        <ul class="widget-posts-list">
+          <li>
+            <img src="images/succulent.jpg" alt="Суккулент алоэ" class="widget-post-image">
+            <span class="widget-post-title">Полив суккулентов</span>
+          </li>
+          <li>
+            <img src="images/pothos.jpg" alt="Потос" class="widget-post-image">
+            <span class="widget-post-title">Топ-5 растений для новичков</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="widget widget-search">
+        <h3 class="widget-title">Поиск по сайту</h3>
+        <form class="search-form" action="#" method="get">
+          <input type="text" name="q" placeholder="Что вы ищете?">
+          <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+      </div>
+    </aside>
+
+  </main>
+
+
+  <section class="subscribe" id="subscribe">
+    <div class="container">
+      <h2>Подпишись на рассылку</h2>
+      <p>Раз в неделю присылаем одно письмо с полезным советом по уходу за растениями.</p>
+
+      <form id="subscribe-form">
+        <input type="email" name="email" placeholder="Ваш email" required>
+        <button type="submit">Подписаться</button>
+      </form>
+
+
+     <p class="subscribe-message">Спасибо! Вы подписаны на рассылку 🌿</p>
+    </div>
+  </section>
+
+
+  <footer class="footer" id="about">
+    <div class="container footer-inner">
+      <p>© 2026 Зелёный дневник</p>
+
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="VK"><i class="fa-brands fa-vk"></i></a>
+      </div>
+
+      <a href="mailto:hello@greendiary.by" class="footer-mail">Написать нам</a>
+    </div>
+  </footer>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

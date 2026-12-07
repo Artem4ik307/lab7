@@ -1,0 +1,379 @@
+*/
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333333;
+  background: #ffffff;
+}
+
+/* Общий контейнер, ограничивающий ширину содержимого */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin: 40px 0 30px;
+  color: #335c3b;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+/* ===========================================
+   ШАПКА САЙТА
+   =========================================== */
+.header {
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #335c3b;
+}
+
+.menu ul {
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  font-weight: 600;
+}
+
+.menu a:hover {
+  color: #4f7a5c;
+}
+
+.search-form {
+  display: flex;
+  width: 100%;
+}
+
+.search-form input {
+  flex: 1 1 auto;
+  border: 1px solid #cfe3d3;
+  border-radius: 4px 0 0 4px;
+  padding: 8px 10px;
+  outline: none;
+}
+
+.search-form button {
+  border: none;
+  background: #4f7a5c;
+  color: #ffffff;
+  padding: 0 14px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+
+.burger {
+  display: none;
+  width: 28px;
+  height: 20px;
+  position: relative;
+  cursor: pointer;
+}
+
+.burger span,
+.burger span::before,
+.burger span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #335c3b;
+  border-radius: 2px;
+}
+
+.burger span {
+  top: 8px;
+}
+
+.burger span::before {
+  top: -8px;
+}
+
+.burger span::after {
+  top: 8px;
+}
+
+
+.content-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 40px auto 50px;
+}
+
+
+.posts-list {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post-card {
+  display: flex;
+  gap: 20px;
+  background: #eef6ef;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.post-image {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.post-title {
+  margin-bottom: 8px;
+  color: #335c3b;
+}
+
+.more-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-weight: bold;
+  color: #4f7a5c;
+}
+
+
+.sidebar {
+  flex: 0 0 280px;
+}
+
+.widget {
+  background: #eef6ef;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.widget-title {
+  margin-bottom: 15px;
+  font-size: 1.05rem;
+  color: #335c3b;
+}
+
+.widget-posts-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.widget-posts-list li:last-child {
+  margin-bottom: 0;
+}
+
+.widget-post-image {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.widget-post-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+
+.subscribe {
+  background: #eef6ef;
+  text-align: center;
+  padding: 60px 0;
+}
+
+.subscribe h2 {
+  color: #335c3b;
+  margin-bottom: 10px;
+}
+
+.subscribe form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.subscribe input {
+  padding: 10px 14px;
+  border: 1px solid #cfe3d3;
+  border-radius: 4px;
+  width: 260px;
+  outline: none;
+}
+
+.subscribe button {
+  padding: 10px 22px;
+  border: none;
+  background: #335c3b;
+  color: #ffffff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.subscribe button:hover {
+  background: #4f7a5c;
+}
+
+
+.subscribe-message {
+  display: none;
+  margin-top: 15px;
+  color: #335c3b;
+  font-weight: bold;
+}
+
+
+.footer {
+  background: #1f3a26;
+  color: #ffffff;
+  padding: 25px 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+}
+
+.social-icons a {
+  color: #ffffff;
+}
+
+.footer-mail {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+
+  .burger {
+    display: block;
+  }
+
+
+  .content-wrap {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+
+  .menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+  }
+
+
+  .menu.active {
+    max-height: 300px;
+  }
+
+  .menu ul {
+    flex-direction: column;
+    padding: 10px 20px;
+  }
+
+  .menu li {
+    border-bottom: 1px solid #eef6ef;
+  }
+
+  .menu a {
+    display: block;
+    padding: 12px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .post-card {
+    flex-direction: column;
+  }
+
+  .post-image {
+    width: 100%;
+    height: 180px;
+  }
+
+  .subscribe form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .subscribe input {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}
